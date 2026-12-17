@@ -2,7 +2,7 @@
                                                        <b>taoufiq@lotfi</b> ───────────────────────────────────────────
        ◆░▒▓██▓▒░◆░▒▓██▓▒░◆░▒▓██▓▒░◆░▒▓██▓▒░◆           . <b>OS</b>: ..... Ubuntu, Debian, macOS, self-hosted everything
              ████████╗ █████╗  ██████╗                 . <b>Uptime</b>: .................... 12+ years of shipping code
-             ╚══██╔══╝██╔══██╗██╔═══██╗                . <b>Timezone</b>: ................. GMT+1 {Casablanca, Morocco}
+             ╚══██╔══╝██╔══██╗██╔═══██╗                . <b>Timezone</b>: ..................... GMT+1 {Alicante, Spain}
                 ██║   ███████║██║   ██║                . <b>Host</b>: .......... Veedoo {CTO} | Baseloop {Founding Eng}
                 ██║   ██╔══██║██║   ██║                . <b>Kernel</b>: ............... Full Stack — Web, Mobile, AI/ML
                 ██║   ██║  ██║╚██████╔╝                . <b>IDE</b>: ....................... Claude Code, Codex, Cursor
@@ -15,7 +15,7 @@
                   ╚═╝ ╚═════╝  ╚═╝                     . <b>Languages.Real</b>: ....................... English, Arabic
        ◆░▒▓██▓▒░◆░▒▓██▓▒░◆░▒▓██▓▒░◆░▒▓██▓▒░◆           .
                                                        . <b>Hobbies.Software</b>: ...... Self-Hosting {Dokploy/Coolify}
-       MA ▸ UA ▸ MD — 3 countries, 1 terminal          . <b>Hobbies.Hardware</b>: . Homelab, Hetzner fleet, GPU compute
+     MA ▸ UA ▸ MD ▸ ES — 4 countries, 1 terminal       . <b>Hobbies.Hardware</b>: . Homelab, Hetzner fleet, GPU compute
     since 2014 · freelance Android ▸ lead ▸ CTO        .
                                                        <b>- Impact </b>────────────────────────────────────────────────
              “architecture is the moat                 . <b><a href="https://www.ukraineshelter.com">UkraineShelter</a></b>: ........ live 3 days after the invasion
@@ -29,6 +29,7 @@
                                                        . <b>LinkedIn</b>: ................ <a href="https://www.linkedin.com/in/taoufiqlotfi">linkedin.com/in/taoufiqlotfi</a>
                                                        . <b>Website</b>: ............................. <a href="https://taoufiqlotfi.com">taoufiqlotfi.com</a>
                                                        . <b>Hire</b>: ..................... <a href="https://taoufiqlotfi.com/mvp">30-day MVP · fractional CTO</a>
+                                                       . <b>Supabase</b>: ............ <a href="https://taoufiqlotfi.com/supabase">migrations · self-hosting · apps</a>
                                                        .
                                                        <b>- GitHub Stats </b>──────────────────────────────────────────
                                                        . <b>Repos</b>: .................... 60 public {Contributed: 22}
