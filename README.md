@@ -27,7 +27,8 @@
                                                        <b>- Contact </b>───────────────────────────────────────────────
                                                        . <b>Email</b>: ........................ <a href="mailto:admin@taoufiqlotfi.tech">admin@taoufiqlotfi.tech</a>
                                                        . <b>LinkedIn</b>: ................ <a href="https://www.linkedin.com/in/taoufiqlotfi">linkedin.com/in/taoufiqlotfi</a>
-                                                       . <b>Website</b>: ............................. <a href="https://www.taoufiqlotfi.com">taoufiqlotfi.com</a>
+                                                       . <b>Website</b>: ............................. <a href="https://taoufiqlotfi.com">taoufiqlotfi.com</a>
+                                                       . <b>Hire</b>: ..................... <a href="https://taoufiqlotfi.com/mvp">30-day MVP · fractional CTO</a>
                                                        .
                                                        <b>- GitHub Stats </b>──────────────────────────────────────────
                                                        . <b>Repos</b>: .................... 60 public {Contributed: 22}
